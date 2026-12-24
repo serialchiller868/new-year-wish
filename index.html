@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08234b" />
+    <title>NEW YEAR WISH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Music will be added soon" disabled>
+      <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="music-label">Music soon</span>
+    </button>
+    <audio id="backgroundMusic" loop preload="metadata">
+      <source src="assets/audio/new-year-song.m4a" type="audio/mp4" />
+    </audio>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <nav class="nav" aria-label="Main navigation">
+          <a class="brand" href="#home">NEW YEAR <span>WISH</span></a>
+          <div class="nav-links">
+            <a href="#memories">Memories</a>
+            <a href="#poetry">Poetry</a>
+            <a href="#letter">Letter</a>
+            <a href="#celebrate">Celebrate</a>
+          </div>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">With affection, for</p>
+          <h1><span id="friendName">Mohtaram</span><em>Sinan Ahmed</em></h1>
+          <p class="hero-copy">A little keepsake of shared moments, heartfelt words, and every beautiful wish for the year ahead.</p>
+          <a class="scroll-cue" href="#memories">
+            <span>Open the memories</span>
+            <b aria-hidden="true">↓</b>
+          </a>
+        </div>
+
+        <div class="countdown" aria-label="New Year countdown">
+          <div><strong id="days">365</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </section>
+
+      <section class="memories section" id="memories">
+        <header class="section-heading reveal">
+          <p>Our treasured archive</p>
+          <h2>Memories, <em>kept close</em></h2>
+        </header>
+
+        <div class="uploaded-media reveal">
+          <div class="uploaded-heading">
+            <p>Photographs & keepsakes</p>
+            <h3>Every little thing worth remembering</h3>
+          </div>
+          <div class="photo-strip" id="uploadedGallery" aria-label="All shared photographs and keepsakes"></div>
+        </div>
+
+        <div class="memory-video reveal">
+          <div class="uploaded-heading">
+            <p>Moving memories</p>
+            <h3>Little moments in motion</h3>
+          </div>
+          <div class="video-grid">
+            <figure>
+              <video controls playsinline preload="metadata">
+                <source src="assets/video/WhatsApp_Video_2026-12-24_at_7.16.45_PM.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <figcaption>Memory one</figcaption>
+            </figure>
+            <figure>
+              <video controls playsinline preload="metadata">
+                <source src="assets/video/WhatsApp_Video_2026-12-24_at_7.16.35_PM-1.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <figcaption>Memory two</figcaption>
+            </figure>
+            <figure class="featured-video">
+              <video controls playsinline preload="metadata">
+                <source src="assets/video/aleezas-message.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <figcaption>A special message from Aleeza</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="poetry section" id="poetry">
+        <div class="urdu-poem reveal" lang="ur" dir="rtl">
+          <p class="urdu-kicker" lang="en" dir="ltr">A few words from my heart</p>
+          <h2>تمہارے نام</h2>
+          <div class="couplets">
+            <p><span>۱</span>تمہاری ذات کا اِکسر ہے میری تشنگی کے لیے،<br />تمہی تو باعثِ تسکین ہو میری زندگی کے لیے۔</p>
+            <p><span>۲</span>تمہاری چشمِ فسوں گر میں عجب تاثیر ہے،<br />کہ دل کو اب کسی اور منظر کی کہاں توقیر ہے۔</p>
+            <p><span>۳</span>تمہارا ذکر ہو تو لفظ بھی معطر ہو جاتے ہیں،<br />مرے خاموش لمحے بھی غزل کے پیکر ہو جاتے ہیں۔</p>
+            <p><span>۴</span>تمہیں سوچوں تو کائنات سمٹ کر دل میں آتی ہے،<br />تمہاری یاد شبِ ہجراں میں بھی قندیل جلاتی ہے۔</p>
+            <p><span>۵</span>تمہاری قربتوں کا لمس نہیں، اک کیفیت ہے،<br />مرے وجود کے ہر گوشے میں تمہاری ہی حکایت ہے۔</p>
+            <p><span>۶</span>نہ تم ماہتاب ہو، نہ کوئی ستارہ ہو فقط،<br />تم وہ نایاب حقیقت ہو جس کا نہیں ثانی اب تک۔</p>
+            <p><span>۷</span>تمہاری ذات پہ لکھوں تو قرطاس کم پڑ جائے،<br />تمہاری مدح میں شاید سخن بھی تھک جائے۔</p>
+            <p><span>۸</span>مرے نصیب کی سب سے حسیں تعبیر ہو تم،<br />میری بے نام دعاؤں کی حسین تقدیر ہو تم۔</p>
+            <p><span>۹</span>اگر کبھی پوچھے کوئی کہ عشق کی انتہا کیا ہے؟<br />کہوں گی، تمہارا ہونا ہی میری کُل کائنات کیا ہے۔</p>
+          </div>
+          <div class="closing-couplet">
+            <span lang="en" dir="ltr">For the very last page</span>
+            <p>تمہیں چاہنا کوئی رسمِ محبت تو نہیں جاناں،<br />یہ وہ عہدِ ازل ہے جسے لفظوں میں نہیں باندھا جاتا۔</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="letter section" id="letter">
+        <div class="letter-wrap reveal">
+          <aside>
+            <p>To the One Who Holds a Special Place in My Heart,</p>
+            <div class="wax-seal" aria-label="With love">∞</div>
+          </aside>
+          <article>
+            <span class="letter-date">December 31</span>
+            <h2>My dearest,<span class="letter-recipient">Sinan Ahmed Sahab</span></h2>
+            <p>I often wonder how a single soul can become such an extraordinary part of another person's universe. You are not merely someone I adore; you are the serenity hidden within my chaos, the poetry behind my silence, and the rarest chapter of my existence.</p>
+            <p>If I could gather all the stars and turn them into words, I would still fall short of describing what you mean to me.</p>
+            <p>You have a peculiar way of making ordinary moments feel ethereal. Even your smallest gestures find a permanent residence in the corridors of my heart. There is something inexplicably beautiful about your existence, something no language could ever articulate.</p>
+            <p>I don't wish for a flawless story with you. I wish for an authentic one, woven with tenderness, patience, laughter, countless conversations, and an affection that never loses its essence.</p>
+            <p>And if the universe ever asks me what my favourite coincidence was, I shall whisper your name.</p>
+            <p>You are my favourite thought, my sweetest paradox, and perhaps the most beautiful mystery I have ever encountered.</p>
+            <p class="signature"><strong>With an affection beyond eloquence,</strong><br /><em>Yours, in the most beautiful sense of the word.</em> ♡<br /><span>Aleeza Zakaullah</span></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wishes section">
+        <header class="section-heading reveal">
+          <p>A handful of wishes</p>
+          <h2>For everything <em>you deserve</em></h2>
+        </header>
+        <div class="wish-grid">
+          <article class="wish reveal"><span>01</span><h3>Gentle mornings</h3><p>Days that begin slowly and end in gratitude.</p></article>
+          <article class="wish reveal"><span>02</span><h3>Beautiful surprises</h3><p>Unexpected doors, open roads, and lovely moments.</p></article>
+          <article class="wish reveal"><span>03</span><h3>Fearless dreams</h3><p>The courage to become everything you imagine.</p></article>
+          <article class="wish reveal"><span>04</span><h3>People who stay</h3><p>Laughter, honesty, warmth, and a place to belong.</p></article>
+        </div>
+      </section>
+
+      <section class="celebrate section" id="celebrate">
+        <div class="celebrate-copy reveal">
+          <p>One last toast</p>
+          <h2>For a year full of <em>wonder</em></h2>
+          <button class="celebrate-button" id="celebrateButton" type="button">
+            <span>Cut the cake</span>
+            <b aria-hidden="true">✦</b>
+          </button>
+        </div>
+
+        <div class="cake-scene" aria-label="A birthday cake">
+          <div class="candles" aria-hidden="true">
+            <i><b></b></i><i><b></b></i><i><b></b></i>
+          </div>
+          <div class="cake">
+            <div class="icing"></div>
+            <div class="cake-body">
+              <span>2027</span>
+            </div>
+            <div class="plate"></div>
+          </div>
+          <p class="cake-message" id="cakeMessage">Make a wish</p>
+        </div>
+      </section>
+
+      <section class="dedication section" id="dedication">
+        <div class="dedication-card reveal">
+          <span class="dedication-flourish" aria-hidden="true">✦</span>
+          <p>A little note, with all my heart</p>
+          <h2>From <em>Aleeza Zakaullah</em></h2>
+          <span class="dedication-heart" aria-label="love">♡</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>NEW YEAR WISH <span class="footer-heart" aria-label="love">♡</span></p>
+      <a href="#home">Back to midnight ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
