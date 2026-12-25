@@ -491,7 +491,6 @@ body { background:var(--cream);color:var(--ink); }
 .video-grid figure { margin:0;min-width:0;background:#071a38;border:1px solid rgba(215,181,109,.4); }
 .memory-video video { display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#071a38; }
 .video-grid figcaption { padding:12px;color:#755c2d;text-align:center;text-transform:uppercase;letter-spacing:.14em;font-size:.58rem; }
-.video-grid .featured-video { grid-column:1/-1;width:calc(50% - 9px);justify-self:center; }
 .poetry { background:radial-gradient(ellipse at 5% 90%,rgba(125,41,66,.42),transparent 42%),linear-gradient(145deg,#16477e,#0b2d58 52%,#071a38); }
 .poetry::before { border-color:rgba(215,181,109,.2); }
 .closing-couplet p { color:#f0d69b; }
