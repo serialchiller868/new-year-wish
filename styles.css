@@ -491,6 +491,7 @@ body { background:var(--cream);color:var(--ink); }
 .video-grid figure { margin:0;min-width:0;background:#071a38;border:1px solid rgba(215,181,109,.4); }
 .memory-video video { display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#071a38; }
 .video-grid figcaption { padding:12px;color:#755c2d;text-align:center;text-transform:uppercase;letter-spacing:.14em;font-size:.58rem; }
+.video-grid .featured-video { grid-column:1/-1;width:calc(50% - 9px);justify-self:center; }
 .poetry { background:radial-gradient(ellipse at 5% 90%,rgba(125,41,66,.42),transparent 42%),linear-gradient(145deg,#16477e,#0b2d58 52%,#071a38); }
 .poetry::before { border-color:rgba(215,181,109,.2); }
 .closing-couplet p { color:#f0d69b; }
@@ -582,4 +583,79 @@ footer a,.footer-heart { color:var(--gold); }
 
 @media (max-width:620px) {
   .wish { min-height:210px;border-bottom:1px solid rgba(215,181,109,.72); }
+}
+
+.heart-letter {
+  position:relative;
+  overflow:hidden;
+  color:#fff3dc;
+  isolation:isolate;
+  background:
+    linear-gradient(145deg,rgba(7,26,56,.79),rgba(89,24,46,.73)),
+    url("assets/photos/letter-background.jpg") center 42%/cover no-repeat;
+}
+.heart-letter::before,.heart-letter::after {
+  content:"";
+  position:absolute;
+  border:1px solid rgba(215,181,109,.16);
+  border-radius:50%;
+  pointer-events:none;
+}
+.heart-letter::before { width:480px;height:480px;top:-320px;left:-140px; }
+.heart-letter::after { width:540px;height:540px;right:-310px;bottom:-360px; }
+.heart-letter-heading { position:relative;z-index:1;text-align:center; }
+.heart-letter-heading > p { color:#f0d48d;text-transform:uppercase;letter-spacing:.28em;font-size:.64rem; }
+.heart-letter-heading h2 { margin:1rem 0 3rem;font:600 clamp(2.8rem,6vw,5rem)/.96 "Cormorant Garamond",serif; }
+.heart-letter-heading h2 em { color:#f0d48d;font-weight:500; }
+.gift-wrap { position:relative;z-index:1;display:flex;flex-direction:column;align-items:center; }
+.gift-box { position:relative;width:112px;height:90px;margin:20px 0 28px;background:linear-gradient(135deg,#9b3854,#702039);border:1px solid #d7b56d;box-shadow:0 14px 32px rgba(0,0,0,.25); }
+.gift-ribbon { position:absolute;top:0;bottom:0;left:45px;width:20px;background:linear-gradient(90deg,#c69c4c,#f0d48d,#bd9141); }
+.gift-lid { position:absolute;z-index:2;top:-13px;left:-9px;width:128px;height:18px;background:linear-gradient(90deg,#bd9141,#f0d48d,#bd9141);border-radius:2px; }
+.gift-bow { position:absolute;z-index:3;top:-34px;left:43px;width:27px;height:23px;border:5px solid #f0d48d;border-radius:80% 15% 80% 15%;transform:rotate(-35deg); }
+.gift-bow::after { content:"";position:absolute;width:27px;height:23px;top:-1px;left:12px;border:5px solid #f0d48d;border-radius:15% 80% 15% 80%;transform:rotate(70deg); }
+.gift-open {
+  display:inline-flex;align-items:center;gap:12px;padding:15px 26px;border:1px solid #d7b56d;
+  color:#fff3dc;background:linear-gradient(145deg,#8c3049,#702039);cursor:pointer;
+  text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;box-shadow:0 10px 24px rgba(0,0,0,.2);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.gift-open:hover { transform:translateY(-3px);box-shadow:0 16px 30px rgba(0,0,0,.28); }
+.gift-open span { color:#f0d48d; }
+.gift-open:focus-visible { outline:2px solid #f1d28d;outline-offset:4px; }
+.heart-letter-paper {
+  position:relative;
+  width:min(760px,100%);
+  margin:30px auto 0;
+  padding:clamp(26px,6vw,58px);
+  color:#f5ead7;
+  background:linear-gradient(145deg,rgba(133,43,67,.98),rgba(83,22,43,.99));
+  border:1px solid #d7b56d;
+  border-radius:3px;
+  box-shadow:inset 0 0 0 7px rgba(215,181,109,.12),inset 0 0 0 9px rgba(215,181,109,.28),0 24px 55px rgba(0,0,0,.3);
+  font:400 1.03rem/1.95 "DM Sans",sans-serif;
+  animation:letter-unfold .55s cubic-bezier(.2,.75,.2,1) both;
+}
+.heart-letter-paper::before {
+  content:"A LETTER FOR YOU";
+  display:block;
+  margin:0 0 26px;
+  padding-bottom:14px;
+  border-bottom:1px solid rgba(156,119,55,.35);
+  color:#f0d48d;
+  text-align:center;
+  letter-spacing:.24em;
+  font:600 .62rem/1.4 "DM Sans",sans-serif;
+}
+.heart-letter-paper[hidden] { display:none; }
+.heart-letter-paper p { margin:0 0 1.25rem; }
+.heart-letter-ending { padding-top:10px;color:#f0d48d;font-family:"Cormorant Garamond",serif;font-size:1.6rem;line-height:1.4; }
+.heart-letter-ending span { white-space:nowrap;font-family:"DM Sans",sans-serif;font-size:1rem; }
+@keyframes letter-unfold {
+  from { opacity:0;transform:translateY(-12px) scaleY(.92);transform-origin:top; }
+  to { opacity:1;transform:translateY(0) scaleY(1); }
+}
+
+@media (max-width:620px) {
+  .heart-letter { padding-left:6vw;padding-right:6vw; }
+  .heart-letter-paper { font-size:.95rem;line-height:1.85; }
 }

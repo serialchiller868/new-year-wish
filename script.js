@@ -156,6 +156,20 @@ document.getElementById("celebrateButton").addEventListener("click", () => {
   if (cut) launchConfetti();
 });
 
+const giftOpen = document.getElementById("giftOpen");
+const heartLetter = document.getElementById("heartLetter");
+giftOpen.addEventListener("click", () => {
+  const isOpening = heartLetter.hidden;
+  heartLetter.hidden = !isOpening;
+  giftOpen.setAttribute("aria-expanded", String(isOpening));
+  giftOpen.innerHTML = isOpening
+    ? 'Close your letter <span aria-hidden="true">✦</span>'
+    : 'Open your letter <span aria-hidden="true">✦</span>';
+  if (isOpening) {
+    requestAnimationFrame(() => heartLetter.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+  }
+});
+
 function launchConfetti() {
   const colors = ["#d7b56d", "#f1e5cf", "#7d2942", "#8da8bd", "#e7c977"];
   for (let i = 0; i < 140; i++) {

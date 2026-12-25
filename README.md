@@ -15,6 +15,6 @@ Then visit `http://localhost:4173`.
 
 ## Personalize
 
-The photo gallery is populated from the filenames listed in `uploadedPhotos` in `script.js`; images use uniform frames and fit without cropping. Videos are displayed in their own section under Memories. Aleeza's uploaded clip is encoded for broad browser playback with light picture cleanup and audio noise reduction/leveling; this can reduce steady background noise but cannot guarantee removal of room echo.
+The photo gallery is populated from the filenames listed in `uploadedPhotos` in `script.js`; images use uniform frames and fit without cropping. Videos are displayed in their own section under Memories.
 
 The supplied audio track is in `assets/audio/new-year-song.m4a` and uses the floating music control.
